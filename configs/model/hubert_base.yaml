@@ -1,0 +1,3 @@
+name: facebook/hubert-base-ls960
+sample_rate: 16000
+extract_hidden_states: true

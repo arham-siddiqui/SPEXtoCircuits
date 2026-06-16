@@ -1,0 +1,7 @@
+name: synthetic_mvp
+num_utterances: 12
+num_layers: 5
+frames_per_utterance: 80
+hidden_dim: 32
+ema_dim: 4
+seed: 0

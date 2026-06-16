@@ -1,0 +1,5 @@
+activation_path: artifacts/activations/synthetic_mvp.npz
+target_path: artifacts/activations/synthetic_targets.npz
+sae_checkpoint: artifacts/sae/synthetic_layer2.pt
+reports_dir: reports
+seed: 0
